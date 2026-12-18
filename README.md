@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -49,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
