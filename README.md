@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0189-rotate-array) |
+| [0219-contains-duplicate-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0485-max-consecutive-ones) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0001-two-sum) |
+| [0219-contains-duplicate-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
 ## Binary Search
@@ -74,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0020-valid-parentheses) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
