@@ -1,14 +1,13 @@
 class Solution:
     def reverseStr(self, s: str, k: int) -> str:
-        arr = list(s)
+        ans = ''
+        rev = True
 
-        for i in range(0, len(arr), 2 * k):
-            left = i
-            right = min(i + k - 1, len(arr) - 1)
+        for i in range(0, len(s), k):
+            if rev:
+                ans += s[i:i+k][::-1]
+            else:
+                ans += s[i:i+k]
+            rev = not rev
 
-            while left < right:
-                arr[left], arr[right] = arr[right], arr[left]
-                left += 1
-                right -= 1
-
-        return "".join(arr)
+        return ans
