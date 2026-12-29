@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0283-move-zeroes) |
+| [0541-reverse-string-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0541-reverse-string-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0205-isomorphic-strings) |
+| [0541-reverse-string-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0541-reverse-string-ii) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Bracket Sequences
 |  |
