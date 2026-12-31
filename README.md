@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
+| [0724-find-pivot-index](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0724-find-pivot-index) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
 |  |
@@ -91,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0219-contains-duplicate-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
