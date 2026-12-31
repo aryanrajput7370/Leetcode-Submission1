@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0496-next-greater-element-i) |
+| [0704-binary-search](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0724-find-pivot-index) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/aryanrajput7370/Leetcode-Submission1/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
